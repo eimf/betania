@@ -16,6 +16,7 @@ function App() {
         <Route path="/ministerios/:slug" element={<MinistryDetailPage />} />
       </Routes>
       <Footer />
+        <a href="mailto:support@jot.rocks?subject=%5BBetania%5D%20App%20support" style={{ display: "block", textAlign: "center", fontSize: 14, padding: 12, textDecoration: "underline" }}>Soporte técnico</a>
     </>
   );
 }
